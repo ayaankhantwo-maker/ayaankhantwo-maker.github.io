@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Shopify">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function (OneSignal) {
+    await OneSignal.init({ appId: "2380924d-f71b-4f4c-9aee-ab31cc4f4e5c" });
+  });
+</script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding-top:30vh">
+<button style="font-size:20px;padding:16px 24px"
+  onclick="OneSignalDeferred.push(function(O){O.Notifications.requestPermission()})">
+  Enable notifications
+</button>
+</body>
+</html>
